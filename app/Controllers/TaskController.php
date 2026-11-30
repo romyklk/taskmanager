@@ -16,8 +16,8 @@ class TaskController {
 
     public function index() {
         $tasks = $this->taskModel->findAll();
-        var_dump($tasks);
-        render('tasks/index', ['tasks' => $tasks]);
+        
+        render('Tasks/index', ['tasks' => $tasks]);
     }
 
 }

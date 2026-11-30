@@ -6,6 +6,10 @@ namespace Composer\Autoload;
 
 class ComposerStaticInit2fe43d4d14835ea7613807da6b4c4e13
 {
+    public static $files = array (
+        'c557eaa57d11ae6847f08df1eb8c5a91' => __DIR__ . '/../..' . '/app/Helpers/render.php',
+    );
+
     public static $prefixLengthsPsr4 = array (
         'A' =>
         array (
