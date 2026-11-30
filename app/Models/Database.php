@@ -1,7 +1,10 @@
 <?php
- 
+
+namespace App\Models;
+
+use PDO;
 require_once __DIR__ . '/../Config/config.php';
- 
+
     class Database{
         private static ?Database $instance = null;
         private PDO $connexion;
@@ -38,6 +41,6 @@ require_once __DIR__ . '/../Config/config.php';
     try {
         $db = Database::getInstance();
         $connexion = $db->getConnexion();
-    } catch (PDOException $e) {
+    } catch (\PDOException $e) {
         echo "erreur : " . $e->getMessage();
     }
