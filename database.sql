@@ -1,4 +1,4 @@
--- Active: 1793880052381@@127.0.0.1@3307@tasks_db
+-- Active: 1772525806919@@127.0.0.1@3306@mysql
 -- Base de données pour l'application de gestion de tâches
 -- Créer la base de données
 CREATE DATABASE IF NOT EXISTS task_manager CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
