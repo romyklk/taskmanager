@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails de la tâche - Gestionnaire de Tâches</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-clipboard-list"></i> Gestionnaire de Tâches</h1>
+            <nav>
+                <a href="index.html">Toutes les tâches</a>
+                <a href="form.html">Nouvelle tâche</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h2><i class="fas fa-file-alt"></i> Détails de la tâche</h2>
+            <div>
+                <a href="index.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Retour à la liste</a>
+            </div>
+        </div>
+
+        <div class="task-detail">
+            <div class="detail-row">
+                <span class="detail-label">Titre :</span>
+                <span class="detail-value">
+                    <strong>Apprendre le MVC</strong>
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Description :</span>
+                <span class="detail-value">
+                    Comprendre l'architecture Model-View-Controller en PHP.<br>
+                    Mettre en pratique les concepts de séparation des responsabilités.<br>
+                    Créer une application complète respectant ce pattern.
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Statut :</span>
+                <span class="detail-value">
+                    <span class="badge badge-statut-progress">En cours</span>
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Priorité :</span>
+                <span class="detail-value">
+                    <span class="badge badge-priorite-high">Haute</span>
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Date d'échéance :</span>
+                <span class="detail-value">
+                    10/12/2025
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Créée le :</span>
+                <span class="detail-value">
+                    01/12/2025 à 14:30
+                </span>
+            </div>
+
+            <div class="detail-actions">
+                <a href="form.html" class="btn btn-warning">
+                    <i class="fas fa-edit"></i> Modifier
+                </a>
+                <a href="#" class="btn btn-danger"
+                    onclick="return confirm('Êtes-vous sûr de vouloir supprimer cette tâche ?')">
+                    <i class="fas fa-trash"></i> Supprimer
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - Gestionnaire de Tâches MVC - Formation PHP OO</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nouvelle tâche - Gestionnaire de Tâches</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-clipboard-list"></i> Gestionnaire de Tâches</h1>
+            <nav>
+                <a href="index.html">Toutes les tâches</a>
+                <a href="form.html">Nouvelle tâche</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Message d'erreur (exemple) -->
+        <div class="error-message">
+            <i class="fas fa-times-circle"></i> Le titre est obligatoire.
+        </div>
+
+        <div class="page-header">
+            <h2><i class="fas fa-plus"></i> Nouvelle tâche</h2>
+            <a href="index.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Retour à la liste</a>
+        </div>
+
+        <form method="POST" class="task-form">
+            <div class="form-group">
+                <label for="titre">Titre <span class="required">*</span></label>
+                <input type="text" id="titre" name="titre" class="form-control" value="" required maxlength="200">
+                <small class="form-help">Le titre de la tâche (maximum 200 caractères)</small>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea id="description" name="description" class="form-control" rows="5"></textarea>
+                <small class="form-help">Description détaillée de la tâche (optionnel)</small>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="statut">Statut <span class="required">*</span></label>
+                    <select id="statut" name="statut" class="form-control" required>
+                        <option value="À faire" selected>À faire</option>
+                        <option value="En cours">En cours</option>
+                        <option value="Terminé">Terminé</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="priorite">Priorité <span class="required">*</span></label>
+                    <select id="priorite" name="priorite" class="form-control" required>
+                        <option value="Basse">Basse</option>
+                        <option value="Moyenne" selected>Moyenne</option>
+                        <option value="Haute">Haute</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="date_echeance">Date d'échéance</label>
+                <input type="date" id="date_echeance" name="date_echeance" class="form-control" value="">
+                <small class="form-help">Date limite pour réaliser la tâche (optionnel)</small>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-plus"></i> Créer la tâche
+                </button>
+                <a href="index.html" class="btn btn-secondary"><i class="fas fa-times"></i> Annuler</a>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - Gestionnaire de Tâches MVC - Formation PHP OO</p>
+        </div>
+    </footer>
+</body>
+
+</html>
